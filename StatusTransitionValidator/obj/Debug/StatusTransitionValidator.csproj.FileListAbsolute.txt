@@ -1,0 +1,7 @@
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\bin\Debug\StatusTransitionValidator.exe.config
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\bin\Debug\StatusTransitionValidator.exe
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\bin\Debug\StatusTransitionValidator.pdb
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\obj\Debug\StatusTransitionValidator.csproj.AssemblyReference.cache
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\obj\Debug\StatusTransitionValidator.csproj.CoreCompileInputs.cache
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\obj\Debug\StatusTransitionValidator.exe
+C:\Users\kiril\OneDrive\Рабочий стол\projects\Innowise\StatusTransitionValidator\StatusTransitionValidator\StatusTransitionValidator\obj\Debug\StatusTransitionValidator.pdb
