@@ -1,24 +1,20 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace StatusTransitionValidator.States
 {
     public class InProgressState : IState
     {
-        public string Name => "Выполняется";
+        public Status Name => Status.InProgress;
 
-        public bool CanTransitionTo(string newStatus, out string reason)
+        public bool CanTransitionTo(Status newStatus, out string reason)
         {
-            if (newStatus == "Завершен" || newStatus == "Проверено")
+            if (newStatus == Status.Checked || newStatus == Status.Completed || newStatus == Status.Waiting)
             {
                 reason = "";
                 return true;
             }
 
-            reason = $"Переход из статуса '{Name}' в статус '{newStatus}' запрещен.";
+            reason = $"Из статуса '{Name}' нельзя перейти в '{newStatus}'.";
             return false;
         }
     }

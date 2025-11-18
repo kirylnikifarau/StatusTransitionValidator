@@ -1,14 +1,50 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\",
+  "WorkspaceRootPath": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\statustransitionvalidator\\states\\draftstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\states\\waitingstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\waitingstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\states\\completedstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\completedstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\states\\checkedstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\checkedstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\statustransitionvalidator\\states\\inprogressstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\inprogressstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\states\\draftstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\draftstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\statustransitionvalidator\\states\\inprogressstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\inprogressstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\states\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\states\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\istatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\istatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\statestatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\statestatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|c:\\users\\kiril\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\innowise\\statustransitionvalidator\\statustransitionvalidator\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DE3973F-3DDE-4A7E-B007-07B6E18E0605}|StatusTransitionValidator\\StatusTransitionValidator.csproj|solutionrelative:statustransitionvalidator\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,34 +54,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DraftState.cs",
-              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StatusTransitionValidator\\States\\DraftState.cs",
-              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\DraftState.cs",
-              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StatusTransitionValidator\\States\\DraftState.cs",
-              "RelativeToolTip": "StatusTransitionValidator\\States\\DraftState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:13:49.24Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "InProgressState.cs",
-              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StatusTransitionValidator\\States\\InProgressState.cs",
-              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\InProgressState.cs",
-              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StatusTransitionValidator\\States\\InProgressState.cs",
-              "RelativeToolTip": "StatusTransitionValidator\\States\\InProgressState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:13:08.945Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -61,6 +71,149 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\Program.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\Program.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\Program.cs*",
+              "RelativeToolTip": "StatusTransitionValidator\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:38.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\Status.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\Status.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\Status.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:34:38.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkOrder.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\WorkOrder.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\WorkOrder.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\WorkOrder.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\WorkOrder.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:45.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StateStatusValidator.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StateStatusValidator.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\StateStatusValidator.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\StateStatusValidator.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\StateStatusValidator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:42.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IStatusValidator.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\IStatusValidator.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\IStatusValidator.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\IStatusValidator.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\IStatusValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:37.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WaitingState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\WaitingState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\WaitingState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\WaitingState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\WaitingState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:36.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\IState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\IState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\IState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\IState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:35.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompletedState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\CompletedState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\CompletedState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\CompletedState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\CompletedState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:33.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckedState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\CheckedState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\CheckedState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\CheckedState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\CheckedState.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:31.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DraftState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\DraftState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\DraftState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\DraftState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\DraftState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:13:49.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InProgressState.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\InProgressState.cs",
+              "RelativeDocumentMoniker": "StatusTransitionValidator\\States\\InProgressState.cs",
+              "ToolTip": "C:\\Users\\kiril\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\projects\\Innowise\\StatusTransitionValidator\\StatusTransitionValidator\\States\\InProgressState.cs",
+              "RelativeToolTip": "StatusTransitionValidator\\States\\InProgressState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:13:08.945Z",
+              "EditorCaption": ""
             }
           ]
         }

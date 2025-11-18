@@ -52,6 +52,7 @@
     <Compile Include="States\CompletedState.cs" />
     <Compile Include="States\DraftState.cs" />
     <Compile Include="States\InProgressState.cs" />
+    <Compile Include="Status.cs" />
     <Compile Include="States\WaitingState.cs" />
     <Compile Include="WorkOrder.cs" />
   </ItemGroup>

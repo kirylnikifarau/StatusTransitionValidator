@@ -1,29 +1,25 @@
-﻿using System;
+﻿using StatusTransitionValidator.States;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using StatusTransitionValidator.States;
 
 namespace StatusTransitionValidator
 {
     public class StateStatusValidator : IStatusValidator
     {
-        private readonly Dictionary<string, IState> _states;
+        private readonly Dictionary<Status, IState> _states;
 
         public StateStatusValidator()
         {
-            _states = new Dictionary<string, IState>
+            _states = new Dictionary<Status, IState>
             {
-                ["Черновик"] = new DraftState(),
-                ["Выполняется"] = new InProgressState(),
-                ["Проверено"] = new CheckedState(),
-                ["Завершен"] = new CompletedState(),
-                ["Ожидание"] = new WaitingState()
+                { Status.Draft, new DraftState() },
+                { Status.InProgress, new InProgressState() },
+                { Status.Checked, new CheckedState() },
+                { Status.Completed, new CompletedState() },
+                { Status.Waiting, new WaitingState() }
             };
         }
 
-        public bool CanTransition(string currentStatus, string newStatus, out string reason)
+        public bool CanTransition(Status currentStatus, Status newStatus, out string reason)
         {
             if (!_states.TryGetValue(currentStatus, out var state))
             {

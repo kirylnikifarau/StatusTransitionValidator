@@ -8,7 +8,7 @@ namespace StatusTransitionValidator
 {
     public interface IStatusValidator
     {
-        bool CanTransition(string currentStatus, string newStatus, out string reason);
+        bool CanTransition(Status currentStatus, Status newStatus, out string reason);
     }
 
 }

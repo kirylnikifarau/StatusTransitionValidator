@@ -8,8 +8,8 @@ namespace StatusTransitionValidator
 {
     public interface IState
     {
-        string Name { get; }
-        bool CanTransitionTo(string newStatus, out string reason);
+        Status Name { get; }
+        bool CanTransitionTo(Status newStatus, out string reason);
     }
 
 }

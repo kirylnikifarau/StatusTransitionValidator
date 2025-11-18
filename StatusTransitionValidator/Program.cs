@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace StatusTransitionValidator
 {
@@ -11,19 +7,19 @@ namespace StatusTransitionValidator
         static void Main(string[] args)
         {
             var validator = new StateStatusValidator();
-            var workOrder = new WorkOrder("Черновик", validator);
+            var workOrder = new WorkOrder(Status.Draft, validator);
 
-            if (!workOrder.TryChangeStatus("Ожидание", out string reason))
+            if (!workOrder.TryChangeStatus(Status.Waiting, out string reason))
             {
                 Console.WriteLine(reason);
             }
 
-            if (!workOrder.TryChangeStatus("Завершен", out string reason1))
+            if (!workOrder.TryChangeStatus(Status.InProgress, out string reason1))
             {
                 Console.WriteLine(reason1);
             }
 
-            Console.WriteLine(workOrder.CurrentStatus);
+            Console.WriteLine($"Текущий статус: {workOrder.CurrentStatus}");
 
             Console.ReadKey();
         }
